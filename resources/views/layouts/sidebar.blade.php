@@ -37,6 +37,23 @@
                         </span>
                     </a>
                 </div>
+                <!-- Only SuperAdmin -->
+                @if ($user->hasRole('SuperAdmin'))
+                <div class="menu-item {{  request()->routeIs('companies.*') ? 'active' : '' }}">
+                    <a href="{{ route('companies.index')}}"
+                        class="menu-link flex items-center grow cursor-pointer border border-transparent gap-[10px] pl-[10px] pr-[10px] py-[6px]"
+                        tabindex="0">
+                        <span class="menu-icon items-start text-gray-500 dark:text-gray-400 w-[20px]">
+                            <i class="ki-filled ki-shop text-lg">
+                            </i>
+                        </span>
+                        <span
+                            class="menu-title text-sm font-semibold text-gray-700 menu-item-active:text-primary menu-link-hover:!text-primary">
+                            Compañias
+                        </span>
+                    </a>
+                </div>
+                @endif
                 <!-- Only Admin -->
                 @if ($user->hasRole('Admin'))
                 <div class="menu-item {{  request()->routeIs('users.*') ? 'active' : '' }}">
@@ -55,6 +72,9 @@
                 </div>
                 @endif
                 <!-- Only Employee -->
+                @if ($user->hasRole('Employee'))
+                
+                @endif
             </div>
         </div>
     </div>

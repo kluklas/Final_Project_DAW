@@ -19,7 +19,7 @@
                     <input name="name" id="name" class="input" placeholder="Nombre del usuario" type="text" value="{{ $user->name ?? '' }}">
                 </div>
                 <div class="flex flex-col gap-1 mb-6">
-                    <label for="email" class="form-label font-normal texet-gray-900 flex items-center align-middle gap-1 max-w-32">
+                    <label for="email" class="form-label font-normal text-gray-900 flex items-center align-middle gap-1 max-w-32">
                         Email
                         <span class="text-danger">*</span>
                     </label>

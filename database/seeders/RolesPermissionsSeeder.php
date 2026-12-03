@@ -20,6 +20,7 @@ class RolesPermissionsSeeder extends Seeder
         $roles = [
             'Admin',
             'User',
+            'SuperAdmin'
         ];
         foreach ($roles as $role) {
             Role::create(['name' => $role]);

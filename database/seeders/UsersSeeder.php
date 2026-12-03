@@ -21,5 +21,13 @@ class UsersSeeder extends Seeder
         ]);
 
         $user->assignRole('Admin');
+
+        $superAdmin = User::create([
+            'name' => 'Lucas',
+            'email' => 'lucasmenargues@gmail.com',
+            'password' => Hash::make('admin'),
+        ]);
+
+        $superAdmin->assignRole('SuperAdmin');
     }
 }

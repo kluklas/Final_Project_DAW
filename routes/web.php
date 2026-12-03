@@ -8,6 +8,7 @@ use Illuminate\Support\Facades\Route;
 Route::middleware(['auth'])->group(function () {
     Route::get('/', [DashboardController::class, 'index'])->name('dashboard');
     require __DIR__ . '/users.php';
+    require __DIR__ . '/companies.php';
 });
 
 Route::middleware('auth:web')->prefix('profile')->name('profile.')->group(function () {

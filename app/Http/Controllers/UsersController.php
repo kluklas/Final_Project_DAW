@@ -113,7 +113,7 @@ class UsersController extends Controller
         } catch (\Exception $e) {
             return response()->json([
                 'status' => false,
-                'message' => 'Error al cambiar el estado del usuario',
+                'message' => 'Error al actualizar el estado del usuario',
                 'error' => $e->getMessage()
             ]);
         }

@@ -53,4 +53,14 @@ class User extends Authenticatable
             'last_login_at' => 'datetime',
         ];
     }
+
+    public function company(): BelongsTo /** Pertenece */
+    {
+        return $this->belongsTo(Company::class);
+    }
+
+    public function employee(): HasOne /** Tiene */
+    {
+        return $this->hasOne(Employee::class, 'user_id');
+    }
 }

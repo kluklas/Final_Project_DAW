@@ -12,10 +12,6 @@
                     <i class="ki-filled ki-menu">
                     </i>
                 </button>
-                <button class="btn btn-icon btn-light btn-clear btn-sm" data-drawer-toggle="#megamenu_wrapper">
-                    <i class="ki-filled ki-burger-menu-2">
-                    </i>
-                </button>
             </div>
         </div>
         <div class="flex items-stretch" id="megamenu_container"></div>
